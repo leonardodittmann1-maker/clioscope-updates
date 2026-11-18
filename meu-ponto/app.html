@@ -1,4 +1,4 @@
-<!doctype html><html lang="pt-BR"><head><meta charset="UTF-8"><meta name="meuponto-ui-revision" content="2026.11.13.2"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#fbfaf8"><title>Meu Ponto</title><style>
+<!doctype html><html lang="pt-BR"><head><meta charset="UTF-8"><meta name="meuponto-ui-revision" content="2026.11.18.1"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#fbfaf8"><title>Meu Ponto</title><style>
 :root{--bg:#faf8f5;--white:#fff;--ink:#26231f;--muted:#857f7a;--line:#eae5df;--accent:#b65c47;--accent2:#d68e78;--mint:#eaf7f0;--green:#147551;--ice:#e8f1fe;--blue:#1768b4;--rose:#fff0e9;--red:#b74e32;--lav:#f0e9fb;--purple:#7352ab}
 *{box-sizing:border-box}html,body{margin:0;min-height:100%;background:var(--bg);color:var(--ink);font:14px system-ui,-apple-system,Roboto,'Segoe UI',sans-serif}button,input,textarea,select{font:inherit}button{cursor:pointer;-webkit-tap-highlight-color:transparent}button:disabled{opacity:.4}h1,h2,h3,p{margin:0}h1{font-size:26px;letter-spacing:-.9px}h2{font-size:18px;letter-spacing:-.45px}h3{font-size:15px}small,.muted{color:var(--muted)}strong{font-weight:750}.app{max-width:720px;margin:0 auto;padding:calc(env(safe-area-inset-top) + 15px) 16px 113px}.header{display:flex;align-items:center;justify-content:space-between;margin:0 0 21px}.logo-title{display:flex;align-items:center;gap:11px}.logo{width:44px;height:44px;object-fit:cover;border-radius:13px}.head-month{font-size:12px;color:var(--muted);background:#fff;border:1px solid var(--line);border-radius:30px;padding:9px 10px}.eyebrow{font-size:11px;font-weight:730;letter-spacing:.65px;color:var(--muted);text-transform:uppercase}.section-title{display:flex;align-items:center;justify-content:space-between;margin:21px 1px 12px}.section-title button{color:var(--accent);background:transparent;border:0;font-weight:750;font-size:12px}.statgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.stat{padding:15px 13px 13px;min-height:110px;border-radius:14px}.stat.green{background:var(--mint);color:var(--green)}.stat.blue{background:var(--ice);color:var(--blue)}.stat.red{background:var(--rose);color:var(--red)}.stat.purple{background:var(--lav);color:var(--purple)}.stathead{display:flex;align-items:center;gap:7px;font-size:11px;font-weight:600}.stat .value{font-size:25px;letter-spacing:-.8px;font-weight:770;margin:9px 0 0;white-space:nowrap}.stat .subtitle{font-size:11px;margin-top:3px}.card{background:white;border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:12px;box-shadow:0 3px 8px #442c1405}.action-scan{display:flex;align-items:center;justify-content:space-between;background:linear-gradient(100deg,#bd755f,#d99b83);color:white;width:100%;border:none;text-align:left;padding:18px 17px;border-radius:15px;box-shadow:0 6px 15px #b16c4730}.action-scan b{font-size:15px}.action-scan small{display:block;margin-top:5px;color:#fff5f0}.circle-arrow{font-size:25px;font-weight:300}.list-row{display:flex;align-items:center;gap:11px;padding:12px 2px;border-bottom:1px solid var(--line);cursor:pointer}.list-row:last-child{border-bottom:0}.daybox{width:45px;min-width:45px;text-align:center}.daybox b{font-size:20px;display:block;line-height:1.25}.daybox small{font-size:10px;text-transform:uppercase}.list-main{min-width:0;flex:1}.list-main strong{font-size:13px}.list-main p{font-size:12px;color:var(--muted);margin-top:4px}.row-right{display:flex;flex-direction:column;align-items:end;gap:5px;white-space:nowrap}.row-right small{font-size:11px}.chip{display:inline-block;border-radius:8px;padding:5px 8px;font-size:10px;font-weight:700;background:#f1efed;color:#69645e}.chip.good{background:#eaf7ea;color:#246a3c}.chip.debit{background:#ffece5;color:#b4482f}.chip.credit{background:#e6f0fe;color:#2867ae}.chip.holiday{background:#f2eafa;color:#8562a4}.empty{text-align:center;padding:25px 10px;color:var(--muted);font-size:13px;line-height:1.55}.page{display:none}.page.active{display:block}.bottom{height:calc(68px + env(safe-area-inset-bottom));padding-bottom:env(safe-area-inset-bottom);background:#fff;position:fixed;bottom:0;left:0;right:0;display:flex;justify-content:center;border-top:1px solid #e9e4e0;z-index:20}.nav-inner{width:100%;max-width:720px;display:grid;grid-template-columns:repeat(5,1fr);align-items:center}.nav{border:0;background:none;color:#8e8a86;display:flex;flex-direction:column;align-items:center;gap:4px;font-size:10px;font-weight:600;padding:6px 3px}.nav.active{color:var(--accent)}.nav svg{width:22px;height:22px;stroke:currentColor;stroke-width:1.85;stroke-linecap:round;stroke-linejoin:round;fill:none}.plus{width:51px;height:51px;background:#bc6f59;color:white;border-radius:50%;font-size:33px;line-height:48px;box-shadow:0 6px 16px #b56b5540;margin-top:-12px}.panel-header{display:flex;align-items:center;justify-content:space-between;gap:6px;margin:0 0 19px}.panel-header button{border:0;background:#fff;color:#6b605a;padding:8px 12px;border-radius:12px}.panel-header strong{font-size:19px}.field{margin:0 0 14px;min-width:0}.field label{display:block;font-size:12px;font-weight:670;color:#68615a;margin-bottom:7px}.field input,.field select,.field textarea{width:100%;height:46px;min-width:0;background:#fbfaf8;border:1px solid #e2dcd5;border-radius:11px;padding:10px 11px;outline:none;color:#26231f;font-size:15px}.field textarea{height:68px;resize:vertical}.field input:focus,.field textarea:focus,.field select:focus{border-color:#c77b63;background:white}.field input::placeholder{color:#b8b4b0}.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}.hint{font-size:11px;color:#a39b95;margin-top:5px;line-height:1.45}.btn{width:100%;border:0;border-radius:12px;background:var(--accent2);color:white;font-weight:730;padding:13px 16px;min-height:44px}.btn.light{background:#faefeb;color:var(--accent)}.btn.outline{border:1px solid #ded8d3;background:#fff;color:#665b55}.btn.danger{background:#fff0ed;color:#c14c3d}.btnline{display:flex;gap:10px}.btnline>*{flex:1;min-width:0}.select-group{display:grid;gap:8px}.choice{display:flex;align-items:start;gap:8px;border:1px solid #e8e1da;padding:11px;border-radius:12px;line-height:1.4}.choice:has(input:checked){border-color:#cb8370;background:#fff4ef}.choice input{accent-color:var(--accent);margin-top:3px}.choice strong{display:block}.choice span{font-size:11px;color:#847c76}.info{background:#f5f0ec;border-radius:12px;padding:12px;font-size:12px;line-height:1.65;color:#6b625c}.spaced{margin-bottom:12px}.timeline .list-row{padding:14px 0}.monthnav{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:15px}.monthnav button{background:#fff;border:1px solid var(--line);border-radius:10px;padding:9px 15px;font-size:18px}.monthnav strong{text-transform:capitalize}.adjust{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px 0;border-bottom:1px solid var(--line)}.adjust button{border:0;background:#fff0ed;color:var(--red);padding:7px 10px;border-radius:8px}.divider{height:1px;background:var(--line);margin:16px 0}.date-message{font-size:12px;color:var(--muted);margin:5px 0 14px}.hidden{display:none!important}.scan-picture{display:block;object-fit:contain;width:100%;max-height:290px;border-radius:12px;background:#f5eee7;margin:12px 0}.toast{position:fixed;bottom:82px;left:50%;transform:translate(-50%,15px);background:#392d26;color:#fff;padding:10px 15px;border-radius:12px;z-index:40;opacity:0;transition:.2s;pointer-events:none;max-width:90vw;text-align:center;font-size:12px}.toast.show{opacity:1;transform:translate(-50%,0)}.progress{font-size:12px;color:var(--muted);margin-top:10px;line-height:1.6}.upload{display:none}details summary{cursor:pointer;color:var(--accent);font-size:12px;margin-top:10px}.ocrtext{white-space:pre-wrap;max-height:150px;overflow:auto;font:11px/1.4 monospace;background:#f8f5f2;padding:10px;border-radius:8px;margin-top:8px}.value-line{display:flex;align-items:baseline;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line)}.value-line:last-child{border-bottom:0}.value-line b{font-size:16px}.label-holiday{background:#f3ebff;color:#71529e;border-radius:9px;padding:7px 11px;margin:9px 0;font-size:11px}.edit-bottom{position:sticky;bottom:78px;background:#faf8f5;padding:7px 0}.status-day{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:14px 0}.status-day div{background:#f8f4f0;border-radius:12px;padding:13px}.status-day b{display:block;margin-top:5px;font-size:17px}.kicker{font-size:11px;color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:.5px}.no-select{user-select:none}@media(min-width:580px){.app{padding-left:28px;padding-right:28px}}
 
@@ -95,6 +95,7 @@
 .sim-stage{border:1px solid #d9e9df;background:#f4faf6}
 .sim-stage h3{font-size:17px}
 .sim-lead{font-size:clamp(21px,6vw,27px);line-height:1.2;font-weight:800;letter-spacing:-.6px;color:#215f47;margin:9px 0 5px}
+.sim-lead.sim-negative{color:var(--red)}
 .sim-stage .value-line{gap:12px;padding:10px 0;border-color:#d9e9df;font-size:13px}
 .sim-stage .value-line b{font-size:14px;text-align:right}
 .sim-warning{font-size:13px;line-height:1.5;margin-top:10px;padding:9px 11px;background:#fff0e9;color:#8a3b2a;border-radius:8px}
@@ -109,6 +110,7 @@
 .sim-date-row small{display:block;margin-top:3px;color:#6d625a}
 .sim-entry-text{flex:1;min-width:0;overflow-wrap:anywhere}
 .sim-entry-value{text-align:right;white-space:nowrap}
+.sim-delay-select{min-height:44px;max-width:55%;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);padding:6px 8px}
 .sim-details h4{margin:12px 0 2px;font-size:13px;color:#66554c}
 .sim-detail-note{margin:8px 0 2px}
 .sim-entry-count{margin:0 0 10px}
@@ -471,7 +473,7 @@
    <p id="simDailyError" class="sim-warning hidden" role="status"></p>
   </div>
   <div class="field">
-   <label for="simTargetDate">Data limite para zerar o saldo</label>
+   <label id="simTargetLabel" for="simTargetDate">Data limite da simulação</label>
    <div class="sim-date-field">
     <input id="simTargetDate" type="date" required aria-describedby="simDateError">
     <button id="simUseSemesterEnd" type="button">Fim do semestre</button>
@@ -494,6 +496,13 @@
     <p id="simEntryMessage" class="sim-rule hidden" role="status"></p>
    </form>
    <div id="simEntries"></div>
+  </div>
+ </details>
+ <details class="card sim-details" id="simDelaysPanel">
+  <summary id="simDelaysLabel">Reclassificar chegadas após o limite</summary>
+  <div class="sim-details-body">
+   <p class="sim-rule">Escolha quais chegadas lançadas no banco você quer simular como atraso em folha. Para alterar o registro de verdade, salve na tela de edição do ponto.</p>
+   <div id="simDelays"></div>
   </div>
  </details>
  <div id="simResults">
@@ -607,6 +616,7 @@ const load=(key,fallback)=>{try{return JSON.parse(localStorage.getItem(key))??fa
  let cfg=normalizeSettings(load('ponto2_cfg',{})),records=load('ponto2_records',{}),adjustments=load('ponto2_adjustments',[]),holidayCache=load('ponto2_holidays',{}),currentMonth=localDate().slice(0,7),homeMonth=load('ponto2_homeMonth',localDate().slice(0,7)),selectedSummaryMonth=localDate().slice(0,7),editFor=localDate(),page='home',scanURL=null,scanBusy=false;let toastTimeout;
 let editReturnContext=null;
 let delayChoiceTouched=false;
+const simulatedPayDates=new Set();
 const save=()=>{localStorage.setItem('ponto2_cfg',JSON.stringify(cfg));localStorage.setItem('ponto2_records',JSON.stringify(records));localStorage.setItem('ponto2_adjustments',JSON.stringify(adjustments));localStorage.setItem('ponto2_holidays',JSON.stringify(holidayCache));localStorage.setItem('ponto2_plannedPeriods',JSON.stringify(plannedPeriods));localStorage.setItem('ponto2_salaryConfig',JSON.stringify(salaryConfig));};
 const alertUser=t=>{let v=$('toast');v.textContent=t;v.classList.add('show');clearTimeout(toastTimeout);toastTimeout=setTimeout(()=>v.classList.remove('show'),3200)};
 const parseTime=t=>{let m=/^(\d{1,2}):(\d{2})$/.exec((t||'').trim());if(!m)return null;let a=+m[1],b=+m[2];return a<24&&b<60?a*60+b:null};
@@ -2497,7 +2507,7 @@ function distributeSimulation(days,target,multiplier){
 function fixedDailySimulation(days,target,minutes,multiplier){
  const creditPerDay=Math.round(minutes*multiplier);
  const daysNeeded=Math.ceil(target/creditPerDay);
- const rows=days.slice(0,daysNeeded).map(date=>({date,minutes,credit:creditPerDay}));
+ const rows=days.map(date=>({date,minutes,credit:creditPerDay}));
  return {rows,work:rows.length*minutes,credit:rows.length*creditPerDay,creditPerDay,daysNeeded};
 }
 
@@ -2507,13 +2517,27 @@ function simulationEntries(){
   Number.isSafeInteger(entry.minutes)&&entry.minutes!==0);
 }
 
-function calculateBankSimulation(today,end,dailyExtra=null){
+function simulationDelayOptions(today,end){
+ const key=semKey(today),options=[];
+ for(const [date,record] of Object.entries(records)){
+  if(semKey(date)!==key||date>end||!record)continue;
+  const result=calc(date,record);
+  if(!result?.lateBank)continue;
+  // Aplicar só a diferença causada pela troca, inclusive sobre um BH consolidado.
+  const modeledBank=result.sheetBankApplied?calc(date,{...record,sheetReference:null}):result;
+  const modeledPay=calc(date,{...record,sheetReference:null,delay:'pay',delayConfirmed:true});
+  options.push({date,entry:record.entry,late:result.lateBank,bankChange:modeledPay.bank-modeledBank.bank});
+ }
+ return options.sort((a,b)=>b.date.localeCompare(a.date));
+}
+
+function calculateBankSimulation(today,end,dailyExtra,delayChange){
  const balance=balanceUntilDate(today),future=futureSimulationEntries(today,end);
  const entries=[...future.entries,...simulationEntries().filter(entry=>entry.date>=today&&entry.date<=end)]
   .sort((a,b)=>a.date.localeCompare(b.date));
  const credit=entries.reduce((sum,entry)=>sum+Math.max(0,entry.minutes),0);
  const debit=entries.reduce((sum,entry)=>sum+Math.max(0,-entry.minutes),0);
- const projected=balance+credit-debit,needed=Math.max(0,-projected);
+ const projected=balance+credit-debit+delayChange,needed=Math.max(0,-projected);
  const available=[],excluded=new Map();
  for(let date=today;date<=end;date=addDays(date,1)){
   const reason=simulationDayExclusion(date);
@@ -2572,6 +2596,21 @@ function renderSimulationEntries(today,end){
  }).join('');
 }
 
+function renderSimulationDelays(options,end){
+ const container=$('simDelays'),focusedDate=document.activeElement?.dataset?.simDelayDate;
+ const heading='Chegadas após '+cfg.end+' lançadas no banco';
+ const selected=options.filter(option=>simulatedPayDates.has(option.date)).length;
+ $('simDelaysLabel').textContent=heading+(selected?' ('+selected+' em atraso na simulação)':'');
+ container.innerHTML=options.map(({date,entry,late,bankChange})=>{
+  const isPay=simulatedPayDates.has(date),dateLabel=fmtDate(date);
+  return '<div class="sim-date-row"><div class="sim-entry-text"><strong>'+dateLabel+' · '+safe(entry)+'</strong>'
+   +'<small>'+simulationDuration(late)+' após o limite'+(isPay?' · '+simulationBalance(bankChange)+' no banco':'')+'</small></div>'
+   +'<select class="sim-delay-select" data-sim-delay-date="'+date+'" aria-label="Tratamento simulado de '+dateLabel+'">'
+   +'<option value="bank"'+(!isPay?' selected':'')+'>Banco de horas</option><option value="pay"'+(isPay?' selected':'')+'>Atraso em folha</option></select></div>';
+ }).join('')||'<p class="sim-detail-note">'+(end?'Nenhuma chegada lançada no banco após o limite neste semestre até a data escolhida.':'Escolha uma data para consultar as chegadas.')+'</p>';
+ if(focusedDate)Array.from(container.querySelectorAll('select')).find(select=>select.dataset.simDelayDate===focusedDate)?.focus({preventScroll:true});
+}
+
 function readSimulationDailyExtra(){
  const hours=$('simDailyHours'),minutes=$('simDailyMinutes');
  if(!hours.validity.valid||!minutes.validity.valid)return null;
@@ -2586,6 +2625,7 @@ function updateSimulation(){
  dateError.classList.toggle('hidden',valid);
  dateError.textContent=valid?'':'Escolha uma data entre '+fmtDate(today)+' e '+fmtDate(semesterEndFor(today))+'.';
  const fixed=$('simMethod').value==='daily',dailyExtra=fixed?readSimulationDailyExtra():null;
+ $('simTargetLabel').textContent=fixed?'Fazer extras até':'Data limite para zerar o saldo';
  $('simDailyFields').classList.toggle('hidden',!fixed);
  let dailyError='';
  if(fixed){
@@ -2600,19 +2640,24 @@ function updateSimulation(){
  const canCalculate=valid&&!dailyError;
  $('simResults').classList.toggle('hidden',!canCalculate);
  renderSimulationEntries(today,valid?end:'');
+ const delayOptions=valid?simulationDelayOptions(today,end):[];
+ renderSimulationDelays(delayOptions,valid?end:'');
+ const selectedDelays=delayOptions.filter(option=>simulatedPayDates.has(option.date));
+ const delayChange=selectedDelays.reduce((sum,option)=>sum+option.bankChange,0);
  const balance=$('simCurrentBalance');
- const d=canCalculate?calculateBankSimulation(today,end,dailyExtra):null;
+ const d=canCalculate?calculateBankSimulation(today,end,dailyExtra,delayChange):null;
  const currentBalance=d?.balance??balanceUntilDate(today);
  balance.textContent=simulationBalance(currentBalance);
  balance.className=simulationBalanceClass(currentBalance);
  if(!d)return;
 
  const {plan}=d,shortDate=value=>fmtDate(value).slice(0,5);
- const remaining=Math.max(0,d.needed-plan.credit);
+ const finalBalance=d.projected+plan.credit,remaining=Math.max(0,-finalBalance);
  let lead='Nenhuma hora extra necessária',note='',warning='';
- if(fixed&&d.needed){
-  lead=plan.daysNeeded+(plan.daysNeeded===1?' dia de extra':' dias de extra')+' para compensar';
-  if(plan.rows.length)note=simulationDuration(plan.work)+' de trabalho extra até o prazo → '+simulationDuration(plan.credit)+' de crédito no banco.';
+ if(fixed){
+  lead=simulationBalance(finalBalance)+' no banco';
+  note=plan.rows.length?simulationDuration(plan.work)+' de trabalho extra até o prazo → '+simulationDuration(plan.credit)+' de crédito no banco.'
+   :'Nenhum dia útil disponível para fazer horas extras.';
  }else if(plan.rows.length){
   const durations=plan.rows.map(row=>row.minutes),min=Math.min(...durations),max=Math.max(...durations);
   lead=(min===max?simulationDuration(min):simulationDuration(min)+' a '+simulationDuration(max))
@@ -2631,15 +2676,15 @@ function updateSimulation(){
   warning+=(warning?' ':'')+'Ficam '+simulationDuration(remaining)+' em débito no prazo escolhido.';
  }
  $('simStages').innerHTML='<article class="card sim-stage"><h3>Até '+shortDate(end)+'</h3>'
-  +'<p class="sim-lead">'+lead+'</p>'
+  +'<p class="sim-lead'+(fixed&&finalBalance<0?' sim-negative':'')+'">'+lead+'</p>'
   +(note?'<p class="sim-result-note">'+note+'</p>':'')
   +(fixed?simulationValueLine('Crédito por dia de extra',simulationDuration(plan.creditPerDay)+' ('+d.multiplier.toLocaleString('pt-BR')+'×)'):'')
   +simulationValueLine('Dias úteis disponíveis',d.available.length)
+  +(fixed?simulationValueLine('Dias de extra para quitar',plan.daysNeeded):'')
   +(fixed&&remaining?simulationValueLine('Trabalho extra para compensar',simulationDuration(plan.daysNeeded*dailyExtra)):'')
   +(!fixed&&plan.rows.length&&plan.rows.length<d.available.length?simulationValueLine('Dias com horas extras',plan.rows.length):'')
-  +(fixed&&plan.rows.length&&!remaining?simulationValueLine('Último dia de extra',shortDate(plan.rows[plan.rows.length-1].date)):'')
-  +simulationValueLine('Saldo com os lançamentos futuros',simulationBalance(d.projected),simulationBalanceClass(d.projected))
-  +simulationValueLine('Saldo previsto com o plano',simulationBalance(d.projected+plan.credit),simulationBalanceClass(d.projected+plan.credit))
+  +simulationValueLine('Saldo antes das horas extras do plano',simulationBalance(d.projected),simulationBalanceClass(d.projected))
+  +(!fixed?simulationValueLine('Saldo previsto com o plano',simulationBalance(finalBalance),simulationBalanceClass(finalBalance)):'')
   +(warning?'<p class="sim-warning">'+warning+'</p>':'')+'</article>';
 
  $('simCalendar').classList.toggle('hidden',!plan.rows.length);
@@ -2654,6 +2699,8 @@ function updateSimulation(){
  let breakdown=simulationValueLine('Saldo atual do banco',simulationBalance(d.balance),simulationBalanceClass(d.balance))
   +simulationValueLine('Débitos até '+shortDate(end),simulationBalance(-d.debit),simulationBalanceClass(-d.debit))
   +simulationValueLine('Créditos até '+shortDate(end),simulationBalance(d.credit),simulationBalanceClass(d.credit));
+ if(selectedDelays.length)
+  breakdown+=simulationValueLine('Efeito das chegadas classificadas como atraso na simulação',simulationBalance(delayChange),simulationBalanceClass(delayChange));
  const price=cfg.bankValue===''?NaN:Number(cfg.bankValue);
  if(end===semesterEndFor(today)&&d.needed&&Number.isFinite(price)&&price>=0)
   breakdown+=simulationValueLine('Desconto estimado sem compensação',brl(d.needed*price));
@@ -2712,6 +2759,13 @@ function bind(){
   cfg.simDate=semesterEndFor(localDate());
   $('simTargetDate').value=cfg.simDate;
   saveSimulationSettings();
+ };
+ $('simDelays').onchange=event=>{
+  const {simDelayDate}=event.target.dataset;
+  if(!simDelayDate)return;
+  if(event.target.value==='pay')simulatedPayDates.add(simDelayDate);
+  else simulatedPayDates.delete(simDelayDate);
+  updateSimulation();
  };
  const entryMessage=$('simEntryMessage');
  const showEntryMessage=message=>{
